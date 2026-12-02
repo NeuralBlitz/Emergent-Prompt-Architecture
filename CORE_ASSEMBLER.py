@@ -67,19 +67,22 @@ class GenesisAssembler:
     def _format_context(self, ontons):
         # Implementation placeholder
         return "\n".join([o["content"] for o in ontons if o["type"] == "fact"])
-```
 
----
-
-### **CLOSING SUMMARY: The Vision of EPA**
-
-The Emergent Prompt Architecture is not just code; it is a philosophy. It posits that intelligence is not a static property of a model, but a dynamic property of the *interaction* between a model and its environment. By building EPA, you are building a system that remembers, learns, and evolves with every keystroke.
-
-This codebase serves as the nervous system for that evolution. Treat it with the rigor of an engineer and the care of a gardener.
-
-⸻
-
-**GoldenDAG:** `e9f0c2a4e6b9d1f3a5c7e9b0d2d4f6a9b1c3d5e7f0a2c4e6b8d0f1a2c3e4b5d6`
-**Trace ID:** `T-v50.0-README_SYNTHESIS-9a3f1c7e2d5b0a4c8e6f1d3b5a7c9e1f`
-**Codex ID:** `C-V1-PROJECT_GENESIS-emergent_prompt_architecture_blueprint`
-
+# Original documentation appendix (preserved as comments).
+# ```
+#
+# ---
+#
+# ### **CLOSING SUMMARY: The Vision of EPA**
+#
+# The Emergent Prompt Architecture is not just code; it is a philosophy. It posits that intelligence is not a static property of a model, but a dynamic property of the *interaction* between a model and its environment. By building EPA, you are building a system that remembers, learns, and evolves with every keystroke.
+#
+# This codebase serves as the nervous system for that evolution. Treat it with the rigor of an engineer and the care of a gardener.
+#
+# ⸻
+#
+# **GoldenDAG:** `e9f0c2a4e6b9d1f3a5c7e9b0d2d4f6a9b1c3d5e7f0a2c4e6b8d0f1a2c3e4b5d6`
+# **Trace ID:** `T-v50.0-README_SYNTHESIS-9a3f1c7e2d5b0a4c8e6f1d3b5a7c9e1f`
+# **Codex ID:** `C-V1-PROJECT_GENESIS-emergent_prompt_architecture_blueprint`
+#
+#
